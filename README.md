@@ -280,14 +280,14 @@ My latest **[blog][blog]** posts:
         write_blog_post(entry, twoline=True)
     print("- and [many more][blog]..")
 ]]] -->
+- **[Skipping macOS in CI](https://nedbatchelder.com/blog/202612/skipping_macos_in_ci)** (27 Dec)<br/>
+Some advanced techniques for fine-tuning how tests are run and coverage is measured. *([read..](https://nedbatchelder.com/blog/202612/skipping_macos_in_ci))*
 - **[How coverage.py is going](https://nedbatchelder.com/blog/202612/how_coveragepy_is_going)** (14 Dec)<br/>
 AI is making open source more difficult, and there’s still no real support from everyone depending on us. *([read..](https://nedbatchelder.com/blog/202612/how_coveragepy_is_going))*
 - **[Human sorting, hardened](https://nedbatchelder.com/blog/202611/human_sorting_hardened)** (25 Nov)<br/>
 How many times can I revisit three lines of code that are 20 years old? *([read..](https://nedbatchelder.com/blog/202611/human_sorting_hardened))*
 - **[Cupcake party](https://nedbatchelder.com/blog/202611/cupcake_party)** (15 Nov)<br/>
 Today is Nat’s 37th birthday. We went to his group home yesterday to celebrate. *([read..](https://nedbatchelder.com/blog/202611/cupcake_party))*
-- **[Evergreen posts](https://nedbatchelder.com/blog/202610/evergreen_posts)** (28 Oct)<br/>
-How blog posts here indicate their age, and how I had too much fun with it. *([read..](https://nedbatchelder.com/blog/202610/evergreen_posts))*
 - and [many more][blog]..
 <!-- [[[end]]] -->
 
@@ -396,7 +396,7 @@ See my blog post **[Cogged GitHub profile][blog_post]** for details.
 <!-- [[[cog
     print(f"*Updated at {datetime.datetime.now():%Y-%m-%d %H:%M} UTC*")
 ]]] -->
-*Updated at 2026-12-27 13:56 UTC*
+*Updated at 2026-12-27 20:14 UTC*
 <!-- [[[end]]] -->
 
 [nedbat]: https://nedbatchelder.com "My site with blog, talks, etc"
